@@ -1,0 +1,46 @@
+body {
+    background-color: #f4f6f8;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor-principal {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+.seccion {
+    margin-bottom: 30px;
+    padding: 15px;
+}
+
+.destacado {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    height: auto;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #999;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+img {
+    width: 300px;
+    height: auto;
+    margin-top: 10px;
+}
